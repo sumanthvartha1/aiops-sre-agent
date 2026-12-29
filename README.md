@@ -31,12 +31,13 @@ The LLM does not execute shell commands or connect directly to the cluster. It r
 
 ## **Available tools**
 
-Tool	Purpose
-discover_services	Discover instrumented services through Jaeger.
-service_metrics	Query recent span rates grouped by status and span kind in Prometheus.
-recent_traces	Inspect sampled traces, error spans and observed service dependencies.
-pod_status	Check container readiness, restarts and previous termination details.
-log_summary	Inspect current and previous container logs locally and return keyword counts.
+| Tool | Purpose |
+| --- | --- |
+| `discover_services` | Discover instrumented services through Jaeger. |
+| `service_metrics` | Query recent span rates grouped by status and span kind in Prometheus. |
+| `recent_traces` | Inspect sampled traces, error spans and observed service dependencies. |
+| `pod_status` | Check container readiness, restarts and previous termination details. |
+| `log_summary` | Inspect current and previous container logs locally and return keyword counts. |
 
 ## **Tech stack**
 - Python 3, standard library, curl
